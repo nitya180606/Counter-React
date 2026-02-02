@@ -1,0 +1,38 @@
+.cont{
+    /* width:30vw;
+    height:20vh; */
+    display:flex;
+    flex-direction: column;
+    background-color: antiquewhite;
+    color:black;
+    padding:1.5rem;
+    border:1px solid black;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    width:20%;
+}
+
+#head{
+    font-size:x-large;
+}
+.count{
+  display:flex;
+    flex-direction: column;   
+    justify-content: center;
+    align-items: center;
+    margin-top:1px;
+    gap:10px;
+}
+
+.btn{
+    background-color: rgb(173, 161, 161);
+    padding: 10px;
+    border-radius: 5px;
+    color:white;
+}
+
+.btn:hover{
+    color:black;
+    background-color: rgb(160, 160, 168);
+}
